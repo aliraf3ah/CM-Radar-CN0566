@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Real-Time Constant-Modulus Radar Waveform for Resolving Closely Spaced Targets on a Low-Cost X-Band Radar"
+type: software
+authors:
+  - given-names: "Ali Abdulkhalig"
+    family-names: "Alghamdi"
+    affiliation: "King Saud University"
+  - given-names: "Abdulaziz Khalid"
+    family-names: "Al-Rouita"
+    affiliation: "King Saud University"
+date-released: "2026-12-07"
+license: MIT
+keywords:
+  - radar
+  - PMCW
+  - FMCW
+  - constant-modulus waveform
+  - CN0566
+  - ADALM-Pluto
+  - range resolution
